@@ -24,11 +24,15 @@ spec:
     server: https://kubernetes.default.svc # The in-cluster Kubernetes API server
   - namespace: kube-system
     server: https://kubernetes.default.svc # The in-cluster Kubernetes API server
+  - namespace: media
+    server: https://kubernetes.default.svc # The in-cluster Kubernetes API server
   - namespace: monitoring
     server: https://kubernetes.default.svc # The in-cluster Kubernetes API server
   - namespace: network
     server: https://kubernetes.default.svc # The in-cluster Kubernetes API server 
   - namespace: rabbitmq
+    server: https://kubernetes.default.svc
+  - namespace: reaper
     server: https://kubernetes.default.svc
   - namespace: utilities
     server: https://kubernetes.default.svc # The in-cluster Kubernetes API server
